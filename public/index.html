@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PaperNews</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <p class="eyebrow">New in the Last 3 Days</p>
+        <h1 class="logo" aria-label="PaperNews"><span>Paper</span><span>News</span></h1>
+      </div>
+      <div class="actions">
+        <div class="language-toggle" aria-label="Language">
+          <button class="active" type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="ko">KO</button>
+        </div>
+        <input id="keywordInput" type="search" placeholder="Keyword" autocomplete="off" />
+        <button id="refreshButton" type="button">Refresh</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="headline">
+        <div>
+          <p class="eyebrow">Trending Now</p>
+          <h2 id="headlineTitle">New rising ranking from the last 3 days</h2>
+        </div>
+        <div class="summary">
+          <strong id="resultCount">-</strong>
+          <span id="updatedAt">-</span>
+        </div>
+      </section>
+
+      <ol id="emergingList" class="ranking-list"></ol>
+      <p id="emptyState" class="empty" hidden>No items to display.</p>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
